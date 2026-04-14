@@ -1,0 +1,55 @@
+.cardContainer {
+  display: grid;
+  height:260px;
+  grid-template-rows: 200px 1fr; 
+  gap: 10px; 
+  background-image: linear-gradient(
+    to bottom, 
+    #54becf 0%, 
+    #0f172a 100%
+  );
+  
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(23, 162, 184, 0.3);
+  transition: transform 0.2s;
+}
+
+.cardContainer:hover {
+  transform: translateY(-5px);
+  border-color: #17A2B8;
+}
+
+.imageWrapper {
+  width: 100%; 
+  height: 200px; 
+  background-color:transparent; 
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.carDetailWrapper {
+  display: flex;
+  flex-direction: row; 
+  gap: 30px;
+  justify-content: center;
+}
+
+.carDetailWrapper p {
+  margin: 0;
+  color: white;
+  text-decoration: none;
+  margin-top:10px;
+
+}
+.carDetailWrapper p:hover{
+ 
+    font-size:1.4rem;
+    color: #d9edf0;
+
+}

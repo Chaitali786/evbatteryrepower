@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("./assets/microcarbonbg.webp");
+  min-height: 80vh;
+  color: #efeee9;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+}

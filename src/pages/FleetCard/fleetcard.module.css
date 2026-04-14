@@ -1,0 +1,93 @@
+.contentFlex{
+  display:grid;   
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 500px;
+  align-items: stretch;
+  gap:20px;
+}
+.imageBox{
+  height:400px;
+  width:100%;
+  display: flex;
+  overflow: hidden;
+  align-items: center;   
+  justify-content: center; 
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+.imageBox img{
+  height:100%;
+  width:100%;
+  object-fit: contain; 
+}
+
+
+
+.bmsArrayBox {
+  height: 100%;
+  background: transparent; 
+  border-radius: 12px;
+  padding: 30px; 
+  color: #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid #333;
+}
+.bmsArrayBox p {
+  margin: 10px 0;
+  font-family: 'Courier New', Courier, monospace; 
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.attributeRow {
+  margin: 12px 0;
+  font-family: 'Courier New', Courier, monospace; 
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 8px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.attrLabel {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: #888; 
+  letter-spacing: 1px;
+}
+
+.attrValue {
+  font-weight: bold;
+  color: #4ade80; 
+  font-size: 1.1rem;
+}
+
+
+.attributeRow:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid #4ade80;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 900px){
+  .contentFlex{
+  display:grid;   
+  grid-template-columns: 1fr ;
+  grid-template-rows: auto; 
+  gap: 15px;
+  }
+  .imageBox{
+    order:1;
+    height: auto; 
+    max-height: 300px;
+  }
+  .bmsArrayBox {
+    order: 2; 
+    height: auto; 
+    padding: 20px;
+  }
+}
